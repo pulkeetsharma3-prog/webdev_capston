@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A responsive student portfolio website." />
+  <title>My Portfolio | Student Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="logo" href="#top">My<span>Portfolio.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+        <h1 id="hero-title">Hi, I am <span class="name-highlight">Your Name</span></h1>
+        <h2 class="role-line">A <span class="animated-role">Full Stack Developer</span></h2>
+        <p class="hero-description">I am a student passionate about building useful, creative and responsive digital experiences. I enjoy learning new technologies and turning ideas into working projects.</p>
+        <div class="hero-actions">
+          <a class="button primary-button" href="#projects">View My Work</a>
+          <a class="button outline-button" href="#contact">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="Illustrated profile avatar">
+        <div class="avatar-circle">
+          <div class="avatar-head"></div>
+          <div class="avatar-neck"></div>
+          <div class="avatar-body"><span class="tie"></span></div>
+        </div>
+        <span class="orbit orbit-one"></span><span class="orbit orbit-two"></span>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading"><p class="eyebrow">GET TO KNOW ME</p><h2>About Me</h2></div>
+      <p class="about-text">Hello! I am <strong>Your Name</strong>, a B.Tech student interested in technology and software development. I am developing my knowledge of programming, web development and problem-solving. I like working on practical projects, exploring new tools and improving my skills through continuous learning. This portfolio is a place to present my learning journey and the projects I create.</p>
+    </section>
+
+    <section class="section section-soft" id="skills">
+      <div class="container">
+        <div class="section-heading"><p class="eyebrow">WHAT I AM LEARNING</p><h2>My Skills</h2><p class="section-subtitle">Technologies and concepts I am practising.</p></div>
+        <div class="skills-grid">
+          <article class="skill-card"><div class="skill-icon">⌘</div><h3>HTML5</h3><p>Semantic page structure</p><span class="skill-level">Beginner</span></article>
+          <article class="skill-card"><div class="skill-icon">✦</div><h3>CSS3</h3><p>Responsive layouts and styling</p><span class="skill-level">Beginner</span></article>
+          <article class="skill-card"><div class="skill-icon">JS</div><h3>JavaScript</h3><p>Web interactivity and logic</p><span class="skill-level">Learning</span></article>
+          <article class="skill-card"><div class="skill-icon">Py</div><h3>Python</h3><p>Programming fundamentals</p><span class="skill-level">Learning</span></article>
+          <article class="skill-card"><div class="skill-icon">▦</div><h3>SQL</h3><p>Database fundamentals</p><span class="skill-level">Learning</span></article>
+          <article class="skill-card"><div class="skill-icon">⌘</div><h3>Git & GitHub</h3><p>Version control basics</p><span class="skill-level">Learning</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading"><p class="eyebrow">SOME THINGS I HAVE MADE</p><h2>My Projects</h2><p class="section-subtitle">Sample project cards — replace these with your actual Lab 2 and other projects.</p></div>
+      <div class="projects-grid">
+        <article class="project-card"><div class="project-top project-blue">01</div><div class="project-content"><p class="project-type">WEB DEVELOPMENT</p><h3>Personal Portfolio</h3><p>A responsive personal website presenting my introduction, skills, projects and contact information.</p><div class="tags"><span>HTML</span><span>CSS</span><span>Flexbox</span></div><a href="#contact" class="text-link">Discuss this project ↗</a></div></article>
+        <article class="project-card"><div class="project-top project-purple">02</div><div class="project-content"><p class="project-type">PYTHON</p><h3>Student Result Calculator</h3><p>A beginner-friendly program that accepts marks, calculates totals and percentages, and displays a result.</p><div class="tags"><span>Python</span><span>Logic</span><span>Basics</span></div><a href="#contact" class="text-link">Discuss this project ↗</a></div></article>
+        <article class="project-card"><div class="project-top project-teal">03</div><div class="project-content"><p class="project-type">DATABASE</p><h3>Library Record System</h3><p>A concept project for organising book details and maintaining simple issue and return records.</p><div class="tags"><span>Database</span><span>SQL</span><span>Learning</span></div><a href="#contact" class="text-link">Discuss this project ↗</a></div></article>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-layout">
+        <div class="contact-copy"><p class="eyebrow">LET'S CONNECT</p><h2>Contact Me</h2><p>Have a question, suggestion or project idea? Send me a message using the form.</p><p class="contact-note">Replace the sample details and connect this form to a backend or form service when you are ready to receive messages.</p></div>
+        <form class="contact-form" id="contactForm">
+          <label for="name">Your Name</label><input id="name" name="name" type="text" placeholder="Enter your name" required />
+          <label for="email">Email Address</label><input id="email" name="email" type="email" placeholder="Enter your email" required />
+          <label for="message">Your Message</label><textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+          <button class="button primary-button submit-button" type="submit">Send Message</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content"><a class="footer-logo" href="#top">MyPortfolio.</a><p>© <span id="year"></span> Your Name. All rights reserved.</p><a href="#top" class="back-top">Back to top ↑</a></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
